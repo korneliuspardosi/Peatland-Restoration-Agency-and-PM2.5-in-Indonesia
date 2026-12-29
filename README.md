@@ -41,12 +41,17 @@ The study uses a monthly panel of 33 provinces from 2010 to 2019 (3,960 observat
 
 ```
 ├── Data/        # Master_Panel_Data.xlsx: monthly province panel, 2010–2019 (3,960 rows, 25 columns)
+├── Code/        # analisis_lengkap.do: Stata do-file for DiD, event study, and robustness checks
 ├── Notebook/    # Prediksi_PM25.ipynb: forecasting models, baselines, and evaluation (reads ../Data/)
 ├── Paper/       # Final paper (PDF)
 └── README.md
 ```
 
 ## How to Run
+
+**Stata (DiD and robustness):** in Stata, `cd` to the repository root and run `do Code/analisis_lengkap.do`. It needs `reghdfe`, `outreg2`, `coefplot`, `boottest`, `xtscc`, `xtcd2`, and `honestdid` (installed automatically from SSC if missing; internet needed). Results are written to a new `hasil/` folder.
+
+**Python (forecasting):**
 
 Open `Notebook/Prediksi_PM25.ipynb` from inside the `Notebook/` folder so that the relative path to `../Data/Master_Panel_Data.xlsx` works. The notebook needs Python 3 with `pandas`, `numpy`, `scipy`, `scikit-learn`, `xgboost`, `matplotlib`, and `openpyxl`.
 
