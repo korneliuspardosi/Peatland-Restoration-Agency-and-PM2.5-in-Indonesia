@@ -41,8 +41,7 @@ The study uses a monthly panel of 33 provinces from 2010 to 2019 (3,960 observat
 
 ```
 ├── Data/        # Master_Panel_Data.xlsx: monthly province panel, 2010–2019 (3,960 rows, 25 columns)
-├── Code/        # analisis_lengkap.do: Stata do-file for DiD, event study, and robustness checks
-├── Notebook/    # Prediksi_PM25.ipynb: forecasting models, baselines, and evaluation (reads ../Data/)
+├── Code/        # analisis_lengkap.do (Stata: DiD, event study, robustness) and Prediksi_PM25.ipynb (Python: forecasting; reads ../Data/)
 ├── Paper/       # Final paper (PDF)
 └── README.md
 ```
@@ -53,7 +52,7 @@ The study uses a monthly panel of 33 provinces from 2010 to 2019 (3,960 observat
 
 **Python (forecasting):**
 
-Open `Notebook/Prediksi_PM25.ipynb` from inside the `Notebook/` folder so that the relative path to `../Data/Master_Panel_Data.xlsx` works. The notebook needs Python 3 with `pandas`, `numpy`, `scipy`, `scikit-learn`, `xgboost`, `matplotlib`, and `openpyxl`.
+Open `Code/Prediksi_PM25.ipynb` from inside the `Code/` folder so that the relative path to `../Data/Master_Panel_Data.xlsx` works. The notebook needs Python 3 with `pandas`, `numpy`, `scipy`, `scikit-learn`, `xgboost`, `matplotlib`, and `openpyxl`.
 
 ## Interactive Dashboard
 
